@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "task-manager": {
+      "command": "/ruta/completa/a/.venv/bin/python",
+      "args": ["/ruta/completa/a/mcp-task-server/server.py"],
+      "env": {}
+    }
+  }
+}
